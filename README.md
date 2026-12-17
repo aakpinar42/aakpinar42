@@ -1,6 +1,6 @@
 ### Hi, I'm Ali 👋
 
-**AI student at the University of Salzburg · IT support → AI security**
+**AI student · IT support → AI security**
 
 I'm working towards becoming an **AI Engineer and AI Security Engineer**: building AI systems and making them secure from day one.
 
