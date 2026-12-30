@@ -7,7 +7,6 @@ I'm working towards becoming an **AI Engineer and AI Security Engineer**: buildi
 **Currently**
 - 🎓 Bachelor in Artificial Intelligence (PLUS Salzburg)
 - 🛠️ 1st-level IT support (tickets, endpoints, Active Directory, users)
-- 📚 Studying for CompTIA Security+ (SY0-701)
 - ⚙️ Learning secure automation with n8n, LLM APIs and Python
 
 **Building next (2027)**
